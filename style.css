@@ -1,0 +1,51 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+header {
+  background: green;
+  color: white;
+  padding: 10px;
+}
+
+.hero {
+  margin-top: 50px;
+}
+
+.btn {
+  background: green;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+}
+
+.car-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.car-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  background: white;
+}
+
+/* Popup */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.popup-content {
+  background: white;
+  padding: 20px;
+  margin: 100px auto;
+  width: 50%;
+}
